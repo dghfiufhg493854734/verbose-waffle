@@ -1,0 +1,811 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стратегическая сессия — Александр Свят</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/scale-overrides.css">
+    <link rel="stylesheet" href="css/compact-overrides.css">
+    <link rel="stylesheet" href="css/cta-effects.css">
+    <link rel="stylesheet" href="css/hero-video.css">
+    <link rel="stylesheet" href="css/checkmarks-animate.css">
+    <link rel="stylesheet" href="css/accent-loop.css">
+    <link rel="stylesheet" href="css/testimonials-overrides.css">
+    <link rel="stylesheet" href="css/review-card-fix.css">
+    <link rel="stylesheet" href="css/testimonials-clean.css">
+    <link rel="stylesheet" href="css/testimonials-modern.css">
+    <link rel="stylesheet" href="css/glassmorphism.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+    <link rel="stylesheet" href="css/pills-simple-fix.css">
+    
+    <!-- ПРОСТОЕ ИСПРАВЛЕНИЕ ПИЛЮЛЬ ДЛЯ МОБИЛЬНЫХ -->
+    <style>
+        @media screen and (max-width: 768px) {
+            /* Просто делаем пилюли меньше */
+            .highlight-pill {
+                font-size: 12px !important;
+                padding: 4px 12px 4px 4px !important;
+                max-width: 85% !important;
+                word-wrap: break-word !important;
+                overflow-wrap: break-word !important;
+                hyphens: auto !important;
+                white-space: normal !important;
+            }
+            
+            .pill-number {
+                width: 20px !important;
+                height: 20px !important;
+                font-size: 10px !important;
+                margin-right: 6px !important;
+            }
+            
+            .pill-icon {
+                width: 12px !important;
+                height: 12px !important;
+                margin-right: 6px !important;
+            }
+        }
+        
+        @media screen and (max-width: 480px) {
+            .highlight-pill {
+                font-size: 11px !important;
+                padding: 3px 10px 3px 3px !important;
+                max-width: 90% !important;
+            }
+            
+            .pill-number {
+                width: 18px !important;
+                height: 18px !important;
+                font-size: 9px !important;
+                margin-right: 5px !important;
+            }
+            
+            .pill-icon {
+                width: 10px !important;
+                height: 10px !important;
+                margin-right: 5px !important;
+            }
+        }
+        
+        @media screen and (max-width: 360px) {
+            .highlight-pill {
+                font-size: 10px !important;
+                padding: 2px 8px 2px 2px !important;
+                max-width: 95% !important;
+            }
+            
+            .pill-number {
+                width: 16px !important;
+                height: 16px !important;
+                font-size: 8px !important;
+                margin-right: 4px !important;
+            }
+            
+            .pill-icon {
+                width: 8px !important;
+                height: 8px !important;
+                margin-right: 4px !important;
+            }
+        }
+    </style>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://s.wordpress.com">
+    <link rel="dns-prefetch" href="//s.wordpress.com">
+    <link rel="preload" as="image"
+        href="https://s.wordpress.com/mshots/v1/https%3A%2F%2Ft.me%2Fot_dushi_ot_svoih?w=250&h=250">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <canvas id="bgPattern"
+        style="position:fixed;z-index:-1;top:0;left:0;width:100vw;height:100vh;pointer-events:none;"></canvas>
+
+    <!-- Переключатель темы отключен -->
+
+    <!-- Hero -->
+    <!-- Hero Video -->
+    <div class="hero-video-container">
+        <video class="hero-video" autoplay muted loop playsinline preload="auto"
+            poster="images/главное изображение на главном блоке.jpg">
+            <source src="images/video.mp4" type="video/mp4">
+            Ваш браузер не поддерживает воспроизведение видео.
+        </video>
+        <div class="hero-video-dim"></div>
+        <div class="hero-video-gradient"></div>
+    </div>
+
+    <!-- video source set to images/video.mp4 (user renamed file) -->
+
+    <div class="container hero-container">
+        <section class="main-offer">
+            <div class="tagline">
+                <img src="images/icon-warning.svg" alt="Иконка">
+                Для мужчин, которые хотят стать сильнее
+            </div>
+            <h1>
+                Стратегическая сессия от Александра, после которой Ты выходишь с готовым планом: как убрать страх
+                конфликта, стать уверенным в себе и развить свою мужественность без походов к психологам, драк на улице
+                и таблеток — <span class="text-orange">через простые практики со своим телом, гормонами и мышлением,
+                    даже если у тебя мало времени и ты сомневаешься в себе</span>
+            </h1>
+            <div class="features">
+                <div class="feature-item">
+                    <img src="images/icon-files.svg" alt="Иконка">
+                    <p>Запись, гайды, доступ к курсу и поддержка включены</p>
+                </div>
+                <div class="feature-item">
+                    <img src="images/icon-plan.svg" alt="Иконка">
+                    <p>Это не теория и не «просто поболтать». Это чёткий план, после которого не выйдет отмазаться,
+                        будто не знаешь, что делать</p>
+                </div>
+            </div>
+            <div class="author-block">
+                <img src="images/author.png" alt="Александр Свят" class="author-photo">
+                <div class="author-info">
+                    <span class="author-title">Автор</span>
+                    <span class="author-name">Александр Свят <img src="images/icon-verified.svg" alt="Верифицирован"
+                            class="verified-icon"></span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Почему я заявляю -->
+    <div class="container">
+        <section class="about-section">
+            <h2>Почему Я так уверенно об этом заявляю?</h2>
+            <div class="about-text">
+                <p>За последние 2 года мне довелось провести более 90 стратегических сессий.</p>
+                <p>Ко мне приходили все: студенты, рабочие в найме, фрилансеры, предприниматели, миллионеры, мужчины за
+                    50, и весьма жёсткие, успешные ребята, которые хотят шатать реальность ещё хлеще — и те, кто на
+                    этапе «порвать жопу, но вырваться с днища».</p>
+                <p>Суть везде одна — нужно убрать страх конфликта, нарастить свою персональную силу и получить
+                    уверенность в себе. Всё!</p>
+            </div>
+            <img src="images/cartoon-image.png" alt="Иллюстрация" class="cartoon-image">
+        </section>
+    </div>
+
+    <!-- Детали (метафора, акцент и список) -->
+    <div class="container">
+        <section class="details-section">
+            <div class="quote-box">
+                <p><b>Давай нырнём в простую метафору.</b> Представь ванну, которая наполняется водой из трубы — и эта
+                    вода выливается на пол. Кто‑то пытается кружкой перелить воду в раковину, другие берут кастрюли или
+                    ведра. А третьи вставляют туда насос и перекачивают воду из ванны, довольные от «сложной схемы». А
+                    нужно что? Просто выдернуть затычку — и вода уйдёт.</p>
+                <p>Это и есть основная проблема: мы не смотрим глубже и не находим простых решений — убираем следствия,
+                    а не причину.</p>
+            </div>
+
+            <p class="accent-text">В этом отличие моей страт‑сессии от обычной «болтологии»: находим причину, применяем
+                простые, рабочие действия и убираем её за счёт работы с телом, мышлением и гормональным фоном. Причина
+                чаще всего кроется в трёх вещах: гормоны, кривые установки и задавленный социальный ранг. Поэтому я
+                прохожу по всем трём аспектам — работает только комплексный подход.</p>
+
+            <h3>В общем, ты можешь продолжать пробовать сам... А можешь — за один созвон со мной получить стратегию под
+                себя:</h3>
+            <ul class="checkmark-list">
+                <li><img src="images/icon-checkmark.svg" alt="Галочка">как чувствовать себя спокойно и хладнокровно в
+                    конфликтах, переговорах и любых иных стрессовых ситуациях</li>
+                <li><img src="images/icon-checkmark.svg" alt="Галочка">как начать чувствовать стальную и непробиваемую
+                    уверенность в себе «по умолчанию»</li>
+                <li><img src="images/icon-checkmark.svg" alt="Галочка">как проще и свободнее проявляться в социуме,
+                    делать то, что хочешь — без вины и стыда</li>
+                <li><img src="images/icon-checkmark.svg" alt="Галочка">как прокачать и укрепить свою мужественность и
+                    ментальный стержень</li>
+                <li><img src="images/icon-checkmark.svg" alt="Галочка">как стать «магнитом» для женщин и выстраивать
+                    отношения на своих правилах</li>
+            </ul>
+        </section>
+    </div>
+
+    <!-- Что ты получишь -->
+    <div class="container">
+        <section class="breakdown-section">
+            <div class="breakdown-header">
+                <div class="handwritten-line">
+                    <p>Ладно, давай расскажу, что конкретно тебя ждёт</p>
+                    <img src="images/underline.svg" alt="Подчеркивание">
+                </div>
+                <div class="header-subline">
+                    <p>— разумеется, зависит от запроса</p>
+                    <img src="images/arrow-curve.svg" alt="Стрелка" class="header-arrow">
+                </div>
+            </div>
+
+            <!-- 1 -->
+            <div class="breakdown-item">
+                <h4>Первое, что Ты получишь:</h4>
+                <div class="highlight-pill"><span class="pill-number">1</span>Полный разбор твоей ситуации и жизни</div>
+                <div class="breakdown-description">
+                    <p>Покажу, что тебя тормозит и что мешает. Откуда растут ноги и что с ними делать.</p>
+                    <p>Увидишь свою жизнь со стороны — честно и местами не особо приятно, но очень отрезвляюще.</p>
+                    <p>Ты, наконец‑то, проснёшься — и может возникнуть мысль: «Меня всё это время наёбывали».</p>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="breakdown-item">
+                <h4>Второе, что Ты получишь:</h4>
+                <div class="highlight-pill"><span class="pill-number">2</span>Разбор анализов на гормоны</div>
+                <div class="breakdown-description">
+                    <p>По желанию — рекомендации по точечной работе с каждым гормоном.</p>
+                    <p>Это не обязательно, но лучше иметь анализы. Навык управления гормонами = управление состояниями,
+                        а значит и жизнью.</p>
+                    <p>Представь панель управления в самолёте: знаешь, куда нажать и что дёрнуть, чтобы вызвать
+                        агрессию, спокойствие или мотивацию.</p>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="breakdown-item">
+                <h4>Третье, что Ты получишь:</h4>
+                <div class="highlight-pill"><span class="pill-number">3</span>Алгоритм работы с рефлексами</div>
+                <div class="breakdown-description">
+                    <p>Наша жизнь — один большой рефлекс. 95% действий выполняется на автомате.</p>
+                    <p>В стрессе реакция «беги» или «замри» — мы меняем её на «бей» через простые упражнения с телом и
+                        психикой.</p>
+                    <p>Чтобы при кипише тело не выдавало ком в горле и дрожь, а сохраняло спокойствие, ледяной контроль
+                        и фокусировку.</p>
+                </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="breakdown-item">
+                <h4>Четвёртое, что Ты получишь:</h4>
+                <div class="highlight-pill"><span class="pill-number">4</span>Схема для образа жизни и гормонального
+                    фона</div>
+                <div class="breakdown-description">
+                    <p>Питание, психика, БАДы, практики, привычки и т. д.</p>
+                    <p>Поймёшь, как за пару недель наладить режим дня, чтобы быть бодрячком — и чтобы «шишка на жизнь»
+                        стояла дробовиком.</p>
+                </div>
+            </div>
+
+            <!-- 5 -->
+            <div class="breakdown-item">
+                <h4>Пятое, что Ты получишь:</h4>
+                <div class="highlight-pill"><span class="pill-number">5</span>Инструменты и концепции для уверенности и
+                    ранга</div>
+                <div class="breakdown-description">
+                    <p>Распаковка агрессии, сжатых эмоций, рост наглости и социального ранга — для внедрения в быт,
+                        работу или бизнес.</p>
+                    <p>Подготовка была в зале — теперь выходим в «соревнование»: новые модели поведения в реальном
+                        социуме.</p>
+                </div>
+            </div>
+
+            <!-- 6 -->
+            <div class="breakdown-item">
+                <h4>Шестое, что Ты получишь:</h4>
+                <div class="highlight-pill"><span class="pill-number">6</span>Мои гайды и рабочие файлы</div>
+                <div class="breakdown-description">
+                    <p>Выжимка без лишнего — бери и применяй.</p>
+                    <p>Чтобы не просто «послушать», а внедрять. Будет ощущение, будто получил чит‑коды к жизни — всё
+                        становится ясным и реализуемым.</p>
+                </div>
+            </div>
+
+            <!-- 7 -->
+            <div class="breakdown-item">
+                <h4>Седьмое, что Ты получишь:</h4>
+                <div class="highlight-pill"><span class="pill-number">7</span>Доступ к базовому курсу «Точка опоры»
+                </div>
+                <div class="breakdown-description">
+                    <p>Если что‑то забудешь — пересмотри. Там выжимка по картине мира, гормонам, работе с телом,
+                        психикой и социумом.</p>
+                    <p>Дойдёшь до результатов даже без моего участия и в комфортном режиме. Это вся база, чтобы
+                        вспомнить и довести до конца.</p>
+                </div>
+            </div>
+
+            <!-- Бонус -->
+            <div class="breakdown-item bonus-item">
+                <h4>И самым жирным бонусом, Ты получишь:</h4>
+                <div class="highlight-pill"><img src="images/icon-gift.svg" class="pill-icon" alt="Подарок">Личная
+                    поддержка после сессии</div>
+                <div class="breakdown-description">
+                    <p>Ты сможешь задавать вопросы лично мне в телеграм, я дам обратную связь — исходя из того, что Ты
+                        применил.</p>
+                    <p>Ты не остаёшься один — есть тот, кто подскажет. Идёшь по плану и опираешься на опыт.</p>
+                    <p>Вся сессия проходит в видео‑созвоне. Длительность — 1,5–2 часа в зависимости от ситуации.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Почему мне стоит доверять -->
+    <div class="container">
+        <section class="trust-section">
+            <h2>Почему мне стоит доверять?</h2>
+            <div class="trust-content">
+                <p><b>Во‑первых,</b> я не «инстаграмный психолог» и не таролог в 13‑ом поколении.</p>
+                <p>Я бывший боец и тренер по ММА, основатель академии единоборств «Рубеж» с 10‑летним стажем.</p>
+                <p>Что такое мужской мир, уверенность, спокойствие и победа над собой — мне известно не по книжкам. Это
+                    выковано сотнями собственных боёв и подготовок бойцов.</p>
+                <p><a href="https://t.me/alexsir_coach/1118" class="btn-cta">Моя история →</a></p>
+                <p><b>Во‑вторых,</b> через меня прошли сотни мужчин с похожими проблемами — и время показало, что метод
+                    работает, как автомат Калашникова. Мне доверяют от молодых ребят и работников в найме — до крупных
+                    бизнесменов, музыкантов и артистов.</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Отзывы клиентов -->
+    <section class="testimonials-modern">
+        <div class="container">
+            <div class="testimonials-header">
+                <div class="section-badge">
+                    <img src="images/icon-verified.svg" alt="Проверено">
+                    <span>Реальные результаты</span>
+                </div>
+                <h2>Что происходит с мужчинами после стратегических сессий</h2>
+                <p class="section-subtitle">90+ проведённых сессий за 2 года. Вот что говорят клиенты:</p>
+            </div>
+
+            <!-- Видеоотзывы -->
+            <div class="video-testimonials-grid">
+                <div class="video-testimonial-card" data-video="1">
+                    <div class="video-container">
+                        <video preload="metadata">
+                            <source src="otzivy/IMG_0747.MP4" type="video/mp4">
+                        </video>
+                        <div class="video-overlay">
+                            <div class="play-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M8 5v14l11-7z" fill="currentColor" />
+                                </svg>
+                            </div>
+                            <div class="video-duration">2:15</div>
+                        </div>
+                        <div class="video-controls">
+                            <div class="controls-row">
+                                <button class="control-btn play-pause-btn">
+                                    <svg class="play-icon" width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M8 5v14l11-7z" fill="currentColor" />
+                                    </svg>
+                                    <svg class="pause-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" style="display: none;">
+                                        <path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z" fill="currentColor" />
+                                    </svg>
+                                </button>
+                                <div class="time-display">
+                                    <span class="current-time">0:00</span>
+                                    <span class="separator">/</span>
+                                    <span class="total-time">2:15</span>
+                                </div>
+                                <div class="progress-container">
+                                    <div class="progress-bar">
+                                        <div class="progress-filled"></div>
+                                        <div class="progress-handle"></div>
+                                    </div>
+                                </div>
+                                <button class="control-btn volume-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z" fill="currentColor" />
+                                    </svg>
+                                </button>
+                                <button class="control-btn fullscreen-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z" fill="currentColor" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-testimonial-card" data-video="2">
+                    <div class="video-container">
+                        <video preload="metadata">
+                            <source src="otzivy/IMG_9304.MOV" type="video/mp4">
+                        </video>
+                        <div class="video-overlay">
+                            <div class="play-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M8 5v14l11-7z" fill="currentColor" />
+                                </svg>
+                            </div>
+                            <div class="video-duration">1:45</div>
+                        </div>
+                        <div class="video-controls">
+                            <div class="controls-row">
+                                <button class="control-btn play-pause-btn">
+                                    <svg class="play-icon" width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M8 5v14l11-7z" fill="currentColor" />
+                                    </svg>
+                                    <svg class="pause-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" style="display: none;">
+                                        <path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z" fill="currentColor" />
+                                    </svg>
+                                </button>
+                                <div class="time-display">
+                                    <span class="current-time">0:00</span>
+                                    <span class="separator">/</span>
+                                    <span class="total-time">1:45</span>
+                                </div>
+                                <div class="progress-container">
+                                    <div class="progress-bar">
+                                        <div class="progress-filled"></div>
+                                        <div class="progress-handle"></div>
+                                    </div>
+                                </div>
+                                <button class="control-btn volume-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z" fill="currentColor" />
+                                    </svg>
+                                </button>
+                                <button class="control-btn fullscreen-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z" fill="currentColor" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="video-testimonial-card" data-video="3">
+                    <div class="video-container">
+                        <video preload="metadata">
+                            <source src="otzivy/IMG_9305.MOV" type="video/mp4">
+                        </video>
+                        <div class="video-overlay">
+                            <div class="play-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M8 5v14l11-7z" fill="currentColor" />
+                                </svg>
+                            </div>
+                            <div class="video-duration">1:30</div>
+                        </div>
+                        <div class="video-controls">
+                            <div class="controls-row">
+                                <button class="control-btn play-pause-btn">
+                                    <svg class="play-icon" width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M8 5v14l11-7z" fill="currentColor" />
+                                    </svg>
+                                    <svg class="pause-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" style="display: none;">
+                                        <path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z" fill="currentColor" />
+                                    </svg>
+                                </button>
+                                <div class="time-display">
+                                    <span class="current-time">0:00</span>
+                                    <span class="separator">/</span>
+                                    <span class="total-time">1:30</span>
+                                </div>
+                                <div class="progress-container">
+                                    <div class="progress-bar">
+                                        <div class="progress-filled"></div>
+                                        <div class="progress-handle"></div>
+                                    </div>
+                                </div>
+                                <button class="control-btn volume-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z" fill="currentColor" />
+                                    </svg>
+                                </button>
+                                <button class="control-btn fullscreen-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z" fill="currentColor" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="video-testimonial-card" data-video="4">
+                    <div class="video-container">
+                        <video preload="metadata">
+                            <source src="otzivy/IMG_9306.MOV" type="video/mp4">
+                        </video>
+                        <div class="video-overlay">
+                            <div class="play-btn">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M8 5v14l11-7z" fill="currentColor" />
+                                </svg>
+                            </div>
+                            <div class="video-duration">2:00</div>
+                        </div>
+                        <div class="video-controls">
+                            <div class="controls-row">
+                                <button class="control-btn play-pause-btn">
+                                    <svg class="play-icon" width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M8 5v14l11-7z" fill="currentColor" />
+                                    </svg>
+                                    <svg class="pause-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" style="display: none;">
+                                        <path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z" fill="currentColor" />
+                                    </svg>
+                                </button>
+                                <div class="time-display">
+                                    <span class="current-time">0:00</span>
+                                    <span class="separator">/</span>
+                                    <span class="total-time">2:00</span>
+                                </div>
+                                <div class="progress-container">
+                                    <div class="progress-bar">
+                                        <div class="progress-filled"></div>
+                                        <div class="progress-handle"></div>
+                                    </div>
+                                </div>
+                                <button class="control-btn volume-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02z" fill="currentColor" />
+                                    </svg>
+                                </button>
+                                <button class="control-btn fullscreen-btn">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z" fill="currentColor" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Текстовые отзывы -->
+            <div class="text-testimonials">
+                <div class="testimonials-carousel">
+                    <!-- Отзыв 1 -->
+                    <div class="testimonial-slide active">
+                        <div class="testimonial-content">
+                            <div class="quote-mark">"</div>
+                            <p>Саша спасибо большое тебе, что откликнулся и вышел на связь. Время общения пролетело. Так много услышал полезного и глубокого. Ты реально услышал запрос и даже лучше, чем я смог тебе его озвучить.</p>
+                            <p>В личном общении понял, что не ошибся в тебе, ты реально крутой даже просто как человек. <strong>Ты очень классный человек и настоящий мужчина и лидер.</strong></p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">А</div>
+                                <div class="author-info">
+                                    <span class="name">Александр</span>
+                                    <span class="role">Клиент</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Отзыв 2 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <div class="quote-mark">"</div>
+                            <p>Саня, красавчик, чётко написал из детства, есть совпадение 👍</p>
+                            <p>Но мне наполовину уже похуй, потому что я с тобой прошёл курс, отзанимался 2 месяца и сейчас ещё зашёл на тренировки.</p>
+                            <p><strong>Чувствую результаты, вижу продвижение. Такое ощущение, как будто мне подарили таблетку счастья</strong> 🎁💥😎🚀🎁</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">С</div>
+                                <div class="author-info">
+                                    <span class="name">Сергей</span>
+                                    <span class="role">Клиент</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Отзыв 3 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <div class="quote-mark">"</div>
+                            <p>Огонь. Я очень доволен, после разбора стал эмоционально лучше себя чувствовать, энергии прибавилось.</p>
+                            <p>Узнал много новых вещей для себя. <strong>Именно такие индивидуальные созвоны дают результат.</strong></p>
+                            <p>Если б я просто смотрел видео, то не узнал бы, в чём у меня трудности. А так ты разобрал мою ситуацию, сказал, в чём именно мои проблемы и как их решить. 🔥</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">М</div>
+                                <div class="author-info">
+                                    <span class="name">Максим</span>
+                                    <span class="role">Клиент</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Отзыв 4 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <div class="quote-mark">"</div>
+                            <p>Делал запрос на работу с гормоналкой, в бонус получил работу с мышлением, что в целом оказалось куда важнее гормоналки, лично для меня.</p>
+                            <p><strong>Открылись глаза на окружение, очень жаль, что в жизни мало тех, кто может просто дать «пощёчину» и конкретно встряхнуть, как это делаешь ты!</strong></p>
+                            <p>Многие вещи реально становятся видимыми и ощутимыми. После разговора будто впервые за 1,5 месяца вдохнул полной грудью!! От души! 🔥</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">Д</div>
+                                <div class="author-info">
+                                    <span class="name">Дмитрий</span>
+                                    <span class="role">Клиент</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Отзыв 5 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <div class="quote-mark">"</div>
+                            <p>Вообще хотел сказать спасибо — состояние меняется, после прослушанных видео как-то в голове меняется, это как-то неосознанно, неуловимо просто изменения происходят, просто из-за того, что ты сфокусировал моё внимание, казалось бы, на мелочах.</p>
+                            <p><strong>Систематически делаю и чувствую себя лучше, увереннее. Мне не хватало вот таких мужских разговоров, советов</strong> 🙌🏻</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">И</div>
+                                <div class="author-info">
+                                    <span class="name">Игорь</span>
+                                    <span class="role">Клиент</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Отзыв 6 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <div class="quote-mark">"</div>
+                            <p>Сань, я очень доволен консультацией, спасибо тебе)))</p>
+                            <p><strong>Ты смог фундамент лютейший заложить, при том что запрос большой и размытый на разные форматы. Очень тебе благодарен. Ты просто настоящий профессионал!</strong> 💪✊</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">А</div>
+                                <div class="author-info">
+                                    <span class="name">Андрей</span>
+                                    <span class="role">Клиент</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Отзыв 7 -->
+                    <div class="testimonial-slide">
+                        <div class="testimonial-content">
+                            <div class="quote-mark">"</div>
+                            <p>Добрый день, Александр, всё отлично, чувствую себя хорошо, записался на кикбоксинг, сегодня вечером первая тренировка. С утра просыпаюсь всегда бодрячком, один раз чуть не проспал — пришлось пропустить холодный душ, аж грустно было 😂</p>
+                            <p><strong>В целом появился внутри стержень, чувствую себя боеспособным, плюс харизма начала проявляться, да и вообще на людях перестал себя зажимать сильно.</strong></p>
+                            <p>Вообще в целом себя намного лучше ощущаю, хочется часто участвовать в чём-то, начал говорить иногда с прохожими на улице, внимание девушек заметил также.</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">В</div>
+                                <div class="author-info">
+                                    <span class="name">Владимир</span>
+                                    <span class="role">Клиент</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" aria-label="Предыдущий отзыв">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M12.5 15L7.5 10L12.5 5" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                    <div class="carousel-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                        <span class="dot" data-slide="3"></span>
+                        <span class="dot" data-slide="4"></span>
+                        <span class="dot" data-slide="5"></span>
+                        <span class="dot" data-slide="6"></span>
+                    </div>
+                    <button class="carousel-btn next" aria-label="Следующий отзыв">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Призыв к действию -->
+            <div class="testimonials-cta">
+                <div class="cta-content">
+                    <h3>Хочешь такие же результаты?</h3>
+                    <p>Более 90 мужчин уже прошли стратегические сессии и изменили свою жизнь</p>
+                    <div class="cta-buttons">
+                        <a href="https://t.me/ot_dushi_ot_svoih" target="_blank" class="btn-secondary">
+                            Все отзывы в канале
+                        </a>
+                        <a href="https://t.me/sirotkin_coach" target="_blank" class="btn-cta">
+                            Записаться на сессию →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Финальные блоки (отбор по анкете) -->
+    <div class="container">
+        <section class="final-pitch-section">
+            <p class="accent-text">И это всего несколько мужчин, согласившихся дать обратную связь публично.</p>
+            <div class="final-text-block">
+                <p>Бывают случаи, что приходят настолько серьёзные ребята, что там не то, что отзывы — лицом светить
+                    нельзя и имя называть.</p>
+                <p>Захочешь посмотреть все отзывы, кейсы и истории — жми сюда: <a href="https://t.me/ot_dushi_ot_svoih"
+                        target="_blank">канал с отзывами</a>.</p>
+            </div>
+
+            <div class="application-info">
+                <h3>Отбираю людей только по анкете</h3>
+                <p>Хочу сказать на берегу — беру не всех. Мне важно, с кем я работаю.</p>
+                <p>Ты заполняешь анкету, я всё изучаю — и только если вижу, что это мой случай и могу дать результат —
+                    газуем!</p>
+                <p class="list-item">— <b>Это индивидуальный продукт</b>, цена не указана специально — не «массовка».
+                </p>
+                <p class="list-item">— Каждую сессию веду как проект — с полной отдачей и вовлечением.</p>
+                <p class="list-item">— Если тебе близко — переходи в ЛС и пиши «Анкета».</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Картинка‑сравнение и CTA -->
+    <div class="container">
+        <img src="images/anketa.png" alt="Анкета — образец" class="anketa-image centered">
+        <section class="brains-section">
+            <img src="images/handwritten-if-close.png" alt="Если тебе близко — заполни анкету"
+                class="handwritten-image centered">
+            <a href="https://t.me/sirotkin_coach" class="btn-cta large-cta" target="_blank">Оставить заявку →</a>
+        </section>
+    </div>
+
+    <!-- P.S. и P.P.S. -->
+    <div class="container">
+        <section class="ps-section">
+            <div class="ps-block">
+                <h4>P.S. Закрывай страницу, если всё ещё думаешь…</h4>
+                <p>Ты можешь выйти и продолжить «сам разбираться»…</p>
+                <p>А можешь заполнить анкету — и уже через пару недель чуять себя так, как не чуял никогда раньше.
+                    Выбор, как всегда, за Тобой!</p>
+                <a href="https://t.me/sirotkin_coach" class="btn-cta" target="_blank">Оставить заявку →</a>
+            </div>
+            <div class="ps-block">
+                <h4>P.P.S. Сейчас будет FOMO</h4>
+                <p>Я всегда беру ограниченное количество людей и только если вижу потенциал — чтобы не было расфокуса, а
+                    было качество и вовлечение.</p>
+                <p>Страт‑сессия — это тяжёлая, личная работа с серьёзными затратами времени и энергии. Если чувствуешь,
+                    что пора выстрелить — оставляй заявку. Остальное возьму на себя.</p>
+                <a href="https://t.me/sirotkin_coach" class="btn-cta" target="_blank">Написать мне →</a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Кнопки в углу экрана -->
+    <div class="fixed-buttons">
+        <a href="#" class="btn-up">Вверх ↑</a>
+        <a href="https://t.me/sirotkin_coach" class="btn-cta" target="_blank">Оставить заявку →</a>
+
+    </div>
+    <canvas id="bgPattern"
+        style="position:fixed;z-index:0;top:0;left:0;width:100vw;height:100vh;pointer-events:none;"></canvas>
+    <script src="js/script.js"></script>
+    <script src="js/preview.js"></script>
+    <script src="js/testimonials-nav.js"></script>
+    <script src="js/insert-reviews.js"></script>
+    <script src="js/testimonials-modern.js"></script>
+    <script src="js/pills-mobile-fix.js"></script>
+    
+    <!-- ПРОСТАЯ ПРОВЕРКА РАЗМЕРОВ ПИЛЮЛЬ -->
+    <script>
+        // Простая проверка размеров пилюль
+        function checkPillSizes() {
+            if (window.innerWidth <= 768) {
+                console.log('📱 Мобильная версия: пилюли должны быть маленькими');
+                
+                const pills = document.querySelectorAll('.highlight-pill');
+                console.log(`Найдено ${pills.length} пилюль на странице`);
+                
+                // Просто проверяем, что стили применились
+                pills.forEach((pill, index) => {
+                    const computedStyle = window.getComputedStyle(pill);
+                    console.log(`Пилюля ${index + 1}: размер шрифта ${computedStyle.fontSize}`);
+                });
+            }
+        }
+        
+        // Запускаем при загрузке
+        window.addEventListener('load', checkPillSizes);
+        
+        // Запускаем при изменении размера
+        window.addEventListener('resize', checkPillSizes);
+    </script>
+</body>
+
+</html>

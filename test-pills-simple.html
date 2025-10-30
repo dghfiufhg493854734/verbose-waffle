@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Простое решение для пилюль</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+    <link rel="stylesheet" href="css/pills-simple-fix.css">
+    <style>
+        .debug-info {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            z-index: 10000;
+        }
+        
+        .test-info {
+            background: rgba(0, 150, 0, 0.8);
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="debug-info">
+        <div>📱 Разрешение: <span id="resolution">Загрузка...</span></div>
+        <div>🎯 Простое решение</div>
+        <div>📏 Маленькие размеры</div>
+    </div>
+
+    <div class="container">
+        <div class="test-info">
+            <h3>🎯 Простое решение для пилюль</h3>
+            <p><strong>Подход:</strong> Просто делаем пилюли меньше на мобильных устройствах</p>
+            <p><strong>Размеры:</strong> 12px → 11px → 10px (в зависимости от экрана)</p>
+        </div>
+        
+        <section class="breakdown-section">
+            <div class="breakdown-header">
+                <h2>Что Ты получишь:</h2>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">1</span>Полный разбор твоей ситуации и жизни
+                </div>
+                <div class="breakdown-description">
+                    <p>Покажу, что тебя тормозит и что мешает. Откуда растут ноги и что с ними делать.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">2</span>Разбор анализов на гормоны
+                </div>
+                <div class="breakdown-description">
+                    <p>По желанию — рекомендации по точечной работе с каждым гормоном.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">3</span>Схема для образа жизни и гормонального фона
+                </div>
+                <div class="breakdown-description">
+                    <p>Умирать свою жизнь со стороны — частично и местами не особо приятно, но очень эффективно.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">4</span>Инструменты и концепции для уверенности и мужественности
+                </div>
+                <div class="breakdown-description">
+                    <p>Длинный текст теперь должен помещаться в маленькую пилюлю.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">5</span>Супер-длинный-текст-с-дефисами-который-должен-поместиться-в-маленькую-пилюлю
+                </div>
+                <div class="breakdown-description">
+                    <p>Экстремально длинный текст для проверки маленьких размеров.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item bonus-item">
+                <div class="highlight-pill">
+                    <img src="images/icon-gift.svg" class="pill-icon" alt="Подарок">
+                    Личная поддержка в чате на протяжении месяца
+                </div>
+                <div class="breakdown-description">
+                    <p>Бонусная пилюля с маленькой иконкой.</p>
+                </div>
+            </div>
+        </section>
+        
+        <div class="test-info">
+            <h4>📏 Размеры по экранам:</h4>
+            <ul style="text-align: left; display: inline-block; font-size: 12px;">
+                <li><strong>768px и меньше:</strong> 12px шрифт, 20px номер</li>
+                <li><strong>480px и меньше:</strong> 11px шрифт, 18px номер</li>
+                <li><strong>360px и меньше:</strong> 10px шрифт, 16px номер</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function updateResolution() {
+            const width = window.innerWidth;
+            const height = window.innerHeight;
+            document.getElementById('resolution').textContent = `${width}x${height}`;
+            
+            // Показываем какой размер должен быть
+            let expectedSize = '18px (десктоп)';
+            if (width <= 360) expectedSize = '10px';
+            else if (width <= 480) expectedSize = '11px';
+            else if (width <= 768) expectedSize = '12px';
+            
+            console.log(`Экран: ${width}x${height}, ожидаемый размер пилюль: ${expectedSize}`);
+        }
+        
+        window.addEventListener('load', updateResolution);
+        window.addEventListener('resize', updateResolution);
+        window.addEventListener('orientationchange', () => {
+            setTimeout(updateResolution, 100);
+        });
+    </script>
+</body>
+</html>

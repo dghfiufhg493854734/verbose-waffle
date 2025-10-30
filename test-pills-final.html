@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Финальный тест пилюль</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+    <link rel="stylesheet" href="css/pills-mobile-fix.css">
+    <style>
+        .debug-info {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            z-index: 10000;
+        }
+    </style>
+</head>
+<body>
+    <div class="debug-info">
+        <div>📱 Разрешение: <span id="resolution">Загрузка...</span></div>
+        <div>🎯 Финальное исправление</div>
+        <div>✅ Максимальная специфичность</div>
+    </div>
+
+    <div class="container">
+        <section class="breakdown-section">
+            <div class="breakdown-header">
+                <h2>Что Ты получишь:</h2>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">1</span>Полный разбор твоей ситуации и жизни
+                </div>
+                <div class="breakdown-description">
+                    <p>Покажу, что тебя тормозит и что мешает. Откуда растут ноги и что с этим делать.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">2</span>Разбор анализов на гормоны
+                </div>
+                <div class="breakdown-description">
+                    <p>По желанию — рекомендации по точечной работе с каждым гормоном.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">3</span>Алгоритм работы с ребенком
+                </div>
+                <div class="breakdown-description">
+                    <p>Представь: ты знаешь утром в какой настроение ребенок и можешь управлять им.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">4</span>Супер-длинный-текст-который-должен-правильно-переноситься-внутри-одной-пилюли-без-разбивки-на-этажи
+                </div>
+                <div class="breakdown-description">
+                    <p>Этот pill с очень длинным текстом должен переносить слова внутри себя.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item bonus-item">
+                <div class="highlight-pill">
+                    <img src="images/icon-gift.svg" class="pill-icon" alt="Подарок">
+                    Личная поддержка в чате на протяжении месяца
+                </div>
+                <div class="breakdown-description">
+                    <p>Это не обычная поддержка. Я буду лично отвечать на твои вопросы и помогать с реализацией.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function updateResolution() {
+            document.getElementById('resolution').textContent = `${window.innerWidth}x${window.innerHeight}`;
+        }
+        
+        window.addEventListener('load', updateResolution);
+        window.addEventListener('resize', updateResolution);
+        window.addEventListener('orientationchange', () => {
+            setTimeout(updateResolution, 100);
+        });
+        
+        // Дополнительная диагностика
+        window.addEventListener('load', () => {
+            const pills = document.querySelectorAll('.highlight-pill');
+            pills.forEach((pill, index) => {
+                const computedStyle = window.getComputedStyle(pill);
+                console.log(`Pill ${index + 1}:`, {
+                    display: computedStyle.display,
+                    width: computedStyle.width,
+                    flexDirection: computedStyle.flexDirection,
+                    alignItems: computedStyle.alignItems
+                });
+            });
+        });
+    </script>
+</body>
+</html>

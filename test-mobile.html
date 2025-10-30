@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Тест мобильной адаптации</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/testimonials-modern.css">
+    <link rel="stylesheet" href="css/glassmorphism.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+    <style>
+        .debug-panel {
+            position: fixed;
+            top: 10px;
+            left: 10px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            z-index: 10000;
+            max-width: 200px;
+        }
+        
+        .debug-info {
+            margin: 2px 0;
+        }
+        
+        .test-section {
+            margin: 20px 0;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .test-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 16px;
+            margin: 16px 0;
+        }
+        
+        .test-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 16px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .button-test {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 16px 0;
+        }
+        
+        .size-indicator {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(255, 0, 0, 0.8);
+            color: white;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 10px;
+            pointer-events: none;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 200vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="debug-panel" id="debugPanel">
+        <div class="debug-info">📱 <span id="deviceType">Загрузка...</span></div>
+        <div class="debug-info">📏 <span id="screenSize">Загрузка...</span></div>
+        <div class="debug-info">👆 <span id="touchSupport">Загрузка...</span></div>
+        <div class="debug-info">🔄 <span id="orientation">Загрузка...</span></div>
+        <div class="debug-info">⚡ <span id="performance">Загрузка...</span></div>
+    </div>
+
+    <div class="container">
+        <h1>📱 Тест мобильной адаптации</h1>
+        
+        <!-- Тест заголовков -->
+        <div class="test-section">
+            <h2>Тест заголовков</h2>
+            <h1>Заголовок H1 - должен адаптироваться</h1>
+            <h2>Заголовок H2 - проверка размера</h2>
+            <h3>Заголовок H3 - читаемость</h3>
+            <h4>Заголовок H4 - мобильная версия</h4>
+            <p>Обычный параграф текста для проверки читаемости на мобильных устройствах. Текст должен быть достаточно крупным и контрастным.</p>
+        </div>
+        
+        <!-- Тест кнопок -->
+        <div class="test-section">
+            <h2>Тест кнопок и областей касания</h2>
+            <div class="button-test">
+                <a href="#" class="btn-cta">CTA кнопка</a>
+                <a href="#" class="btn-secondary">Вторичная кнопка</a>
+                <a href="#" class="btn-up">Кнопка вверх</a>
+            </div>
+            <p>Все кнопки должны быть минимум 44x44px для удобного касания.</p>
+        </div>
+        
+        <!-- Тест сетки -->
+        <div class="test-section">
+            <h2>Тест адаптивной сетки</h2>
+            <div class="test-grid">
+                <div class="test-card">
+                    <h3>Карточка 1</h3>
+                    <p>Контент первой карточки. На мобильных должна занимать всю ширину.</p>
+                </div>
+                <div class="test-card">
+                    <h3>Карточка 2</h3>
+                    <p>Контент второй карточки. Проверяем адаптивность.</p>
+                </div>
+                <div class="test-card">
+                    <h3>Карточка 3</h3>
+                    <p>Контент третьей карточки. Тест переноса строк.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Тест видео отзывов -->
+        <div class="test-section">
+            <h2>Тест видео отзывов</h2>
+            <div class="video-testimonials-grid">
+                <div class="video-testimonial-card">
+                    <div class="video-container">
+                        <div class="play-button"></div>
+                        <div class="size-indicator">Видео 1</div>
+                    </div>
+                    <div class="testimonial-info">
+                        <h4>Тестовый отзыв 1</h4>
+                        <div class="testimonial-meta">Клиент • 2 минуты</div>
+                        <div class="testimonial-preview">Это тестовый отзыв для проверки мобильной адаптации. Текст должен корректно отображаться.</div>
+                    </div>
+                </div>
+                
+                <div class="video-testimonial-card">
+                    <div class="video-container">
+                        <div class="play-button"></div>
+                        <div class="size-indicator">Видео 2</div>
+                    </div>
+                    <div class="testimonial-info">
+                        <h4>Тестовый отзыв 2</h4>
+                        <div class="testimonial-meta">Клиент • 3 минуты</div>
+                        <div class="testimonial-preview">Второй тестовый отзыв. Проверяем как выглядит на разных размерах экрана.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Тест breakdown элементов -->
+        <div class="test-section">
+            <h2>Тест breakdown элементов</h2>
+            <div class="breakdown-item">
+                <h4>Первый пункт</h4>
+                <div class="highlight-pill"><span class="pill-number">1</span>Тестовый highlight pill</div>
+                <p>Описание первого пункта. Проверяем как выглядит на мобильных устройствах.</p>
+            </div>
+            
+            <div class="breakdown-item">
+                <h4>Второй пункт</h4>
+                <div class="highlight-pill"><span class="pill-number">2</span>Еще один pill для теста</div>
+                <p>Описание второго пункта с более длинным текстом для проверки переносов.</p>
+            </div>
+            
+            <div class="breakdown-item bonus-item">
+                <h4>🎁 Бонусный элемент</h4>
+                <div class="highlight-pill">Особый бонус</div>
+                <p>Это бонусный элемент с особым оформлением.</p>
+            </div>
+        </div>
+        
+        <!-- Тест форм -->
+        <div class="test-section">
+            <h2>Тест форм (если есть)</h2>
+            <input type="text" placeholder="Тестовое поле ввода">
+            <textarea placeholder="Тестовая текстовая область" rows="3"></textarea>
+            <button class="btn-cta">Отправить</button>
+        </div>
+        
+        <!-- Тест изображений -->
+        <div class="test-section">
+            <h2>Тест изображений</h2>
+            <div class="anketa-image">
+                📋 Имитация анкеты
+            </div>
+            <p>Изображения должны адаптироваться под ширину экрана.</p>
+        </div>
+        
+        <!-- Финальная секция -->
+        <div class="test-section">
+            <h2>🎉 Тест завершен</h2>
+            <p>Если все элементы корректно отображаются и удобны для использования, мобильная адаптация работает правильно.</p>
+            <div class="button-test">
+                <a href="index.html" class="btn-cta">Вернуться к сайту</a>
+                <a href="#" class="btn-secondary" onclick="location.reload()">Перезагрузить</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Фиксированные кнопки -->
+    <div class="fixed-buttons">
+        <a href="#" class="btn-up">Вверх ↑</a>
+        <a href="https://t.me/test" class="btn-cta" target="_blank">Тест CTA →</a>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Обновление отладочной панели
+        function updateDebugInfo() {
+            const debugPanel = document.getElementById('debugPanel');
+            if (!debugPanel) return;
+            
+            const deviceType = window.innerWidth <= 480 ? 'Mobile' : 
+                              window.innerWidth <= 768 ? 'Tablet' : 'Desktop';
+            
+            const touchSupport = 'ontouchstart' in window ? 'Да' : 'Нет';
+            const orientation = window.innerHeight > window.innerWidth ? 'Портрет' : 'Ландшафт';
+            const performance = navigator.hardwareConcurrency ? `${navigator.hardwareConcurrency} ядер` : 'Неизвестно';
+            
+            document.getElementById('deviceType').textContent = deviceType;
+            document.getElementById('screenSize').textContent = `${window.innerWidth}x${window.innerHeight}`;
+            document.getElementById('touchSupport').textContent = touchSupport;
+            document.getElementById('orientation').textContent = orientation;
+            document.getElementById('performance').textContent = performance;
+        }
+        
+        // Обновляем при загрузке и изменении размера
+        window.addEventListener('load', updateDebugInfo);
+        window.addEventListener('resize', updateDebugInfo);
+        window.addEventListener('orientationchange', () => {
+            setTimeout(updateDebugInfo, 100);
+        });
+        
+        // Скрыть/показать отладочную панель по двойному тапу
+        let tapCount = 0;
+        document.addEventListener('touchend', function() {
+            tapCount++;
+            if (tapCount === 2) {
+                const panel = document.getElementById('debugPanel');
+                panel.style.display = panel.style.display === 'none' ? 'block' : 'none';
+                tapCount = 0;
+            }
+            setTimeout(() => tapCount = 0, 300);
+        });
+    </script>
+</body>
+</html>

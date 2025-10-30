@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест исправленных пилюль</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .breakdown-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 12px;
+            margin: 20px 0;
+            backdrop-filter: blur(10px);
+        }
+        
+        .highlight-pill {
+            background: rgba(59, 130, 246, 0.8);
+            color: white;
+            font-weight: 500;
+        }
+        
+        .debug-info {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            z-index: 10000;
+        }
+    </style>
+</head>
+<body>
+    <div class="debug-info">
+        <div>📱 Разрешение: <span id="resolution">Загрузка...</span></div>
+        <div>✅ Пилюли исправлены</div>
+    </div>
+
+    <div class="container">
+        <h1>✅ Исправленные пилюли</h1>
+        <p>Теперь пилюли должны быть в одну строку по длине подписи с переносом текста внутри.</p>
+        
+        <div class="breakdown-item">
+            <h4>Первое, что Ты получишь:</h4>
+            <div class="highlight-pill">
+                <span class="pill-number">1</span>Полный разбор твоей ситуации и жизни
+            </div>
+            <p>Покажу, что тебя тормозит и что мешает. Откуда растут ноги и что с этим делать.</p>
+        </div>
+        
+        <div class="breakdown-item">
+            <h4>Второе, что Ты получишь:</h4>
+            <div class="highlight-pill">
+                <span class="pill-number">2</span>Разбор анализов на гормоны
+            </div>
+            <p>По желанию — рекомендации по точечной работе с каждым гормоном.</p>
+        </div>
+        
+        <div class="breakdown-item">
+            <h4>Третье, что Ты получишь:</h4>
+            <div class="highlight-pill">
+                <span class="pill-number">3</span>Алгоритм работы с ребенком
+            </div>
+            <p>Представь: ты знаешь утром в какой настроение ребенок и можешь управлять им.</p>
+        </div>
+        
+        <div class="breakdown-item">
+            <h4>Очень длинный текст:</h4>
+            <div class="highlight-pill">
+                <span class="pill-number">4</span>Супер-длинный-текст-который-должен-правильно-переноситься-внутри-одной-пилюли-без-разбивки-на-этажи
+            </div>
+            <p>Этот pill с очень длинным текстом должен переносить слова внутри себя.</p>
+        </div>
+        
+        <div class="breakdown-item">
+            <h4>С иконкой:</h4>
+            <div class="highlight-pill" style="background: rgba(255, 215, 0, 0.8); color: #000;">
+                <img src="images/icon-gift.svg" class="pill-icon" alt="Подарок" style="filter: invert(1);">
+                Личная поддержка в чате на протяжении месяца
+            </div>
+            <p>Бонусный pill с иконкой тоже должен быть в одну строку.</p>
+        </div>
+    </div>
+
+    <script>
+        function updateResolution() {
+            document.getElementById('resolution').textContent = `${window.innerWidth}x${window.innerHeight}`;
+        }
+        
+        window.addEventListener('load', updateResolution);
+        window.addEventListener('resize', updateResolution);
+        window.addEventListener('orientationchange', () => {
+            setTimeout(updateResolution, 100);
+        });
+    </script>
+</body>
+</html>

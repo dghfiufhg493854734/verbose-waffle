@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест полной замены стилей пилюль</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+    <link rel="stylesheet" href="css/mobile-pills-complete.css">
+    <style>
+        .debug-info {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            z-index: 10000;
+        }
+        
+        .test-info {
+            background: rgba(0, 100, 0, 0.8);
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="debug-info">
+        <div>📱 Разрешение: <span id="resolution">Загрузка...</span></div>
+        <div>🔄 Полная замена стилей</div>
+        <div>💪 Использует all: unset</div>
+    </div>
+
+    <div class="container">
+        <div class="test-info">
+            <h3>🧪 Тест полной замены стилей пилюль</h3>
+            <p>Этот подход использует <code>all: unset</code> для полного сброса стилей, а затем применяет новые.</p>
+        </div>
+        
+        <section class="breakdown-section">
+            <div class="breakdown-header">
+                <h2>Что Ты получишь:</h2>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">1</span>Полный разбор твоей ситуации и жизни
+                </div>
+                <div class="breakdown-description">
+                    <p>Покажу, что тебя тормозит и что мешает. Откуда растут ноги и что с этим делать.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">2</span>Разбор анализов на гормоны
+                </div>
+                <div class="breakdown-description">
+                    <p>По желанию — рекомендации по точечной работе с каждым гормоном.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">3</span>Алгоритм работы с ребенком
+                </div>
+                <div class="breakdown-description">
+                    <p>Представь: ты знаешь утром в какой настроение ребенок и можешь управлять им.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">4</span>Инструменты и концепции для уверенности и мужественности
+                </div>
+                <div class="breakdown-description">
+                    <p>Длинный текст должен переноситься внутри пилюли, не создавая новые строки.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">5</span>Супер-мега-длинный-текст-с-дефисами-который-должен-правильно-переноситься-внутри-одной-пилюли-без-разбивки
+                </div>
+                <div class="breakdown-description">
+                    <p>Экстремально длинный текст с дефисами для проверки переносов.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item bonus-item">
+                <div class="highlight-pill">
+                    <img src="images/icon-gift.svg" class="pill-icon" alt="Подарок">
+                    Личная поддержка в чате на протяжении месяца
+                </div>
+                <div class="breakdown-description">
+                    <p>Бонусная пилюля с иконкой должна работать так же хорошо.</p>
+                </div>
+            </div>
+        </section>
+        
+        <div class="test-info">
+            <h4>✅ Критерии успеха:</h4>
+            <ul style="text-align: left; display: inline-block;">
+                <li>Все пилюли в одну строку (блок)</li>
+                <li>Номера inline с текстом</li>
+                <li>Длинный текст переносится внутри</li>
+                <li>Иконки работают правильно</li>
+                <li>Адаптивность на всех экранах</li>
+            </ul>
+        </div>
+    </div>
+
+    <script>
+        function updateResolution() {
+            document.getElementById('resolution').textContent = `${window.innerWidth}x${window.innerHeight}`;
+        }
+        
+        window.addEventListener('load', updateResolution);
+        window.addEventListener('resize', updateResolution);
+        window.addEventListener('orientationchange', () => {
+            setTimeout(updateResolution, 100);
+        });
+        
+        // Диагностика стилей
+        window.addEventListener('load', () => {
+            const pills = document.querySelectorAll('.highlight-pill');
+            console.log('🔍 Диагностика пилюль:');
+            pills.forEach((pill, index) => {
+                const computedStyle = window.getComputedStyle(pill);
+                console.log(`Пилюля ${index + 1}:`, {
+                    display: computedStyle.display,
+                    width: computedStyle.width,
+                    flexDirection: computedStyle.flexDirection,
+                    alignItems: computedStyle.alignItems,
+                    textAlign: computedStyle.textAlign
+                });
+            });
+        });
+    </script>
+</body>
+</html>

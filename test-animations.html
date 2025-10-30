@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест анимаций появления блоков</title>
+    <link rel="stylesheet" href="css/glassmorphism.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 300vh;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .test-section {
+            padding: 80px 0;
+            margin: 40px 0;
+        }
+        
+        .test-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 20px;
+            margin: 30px 0;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        h1, h2, h3 {
+            color: white;
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            font-size: 3rem;
+            margin-bottom: 40px;
+        }
+        
+        p {
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 20px;
+        }
+        
+        .highlight-pill {
+            display: inline-block;
+            background: rgba(59, 130, 246, 0.8);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            margin: 10px 5px;
+            font-weight: 500;
+        }
+        
+        .breakdown-item {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 20px 0;
+            border-left: 4px solid rgba(59, 130, 246, 0.8);
+        }
+        
+        .bonus-item {
+            background: rgba(255, 215, 0, 0.1);
+            border-left-color: rgba(255, 215, 0, 0.8);
+        }
+        
+        .btn-cta {
+            display: inline-block;
+            background: rgba(255, 107, 53, 0.9);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 20px 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-cta:hover {
+            background: rgba(255, 107, 53, 1);
+            transform: translateY(-2px);
+        }
+        
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+        
+        .video-testimonial-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 25px;
+            border-radius: 20px;
+            margin: 25px 0;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .anketa-image {
+            width: 100%;
+            max-width: 600px;
+            height: 400px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            margin: 40px auto;
+        }
+        
+        .section-badge {
+            display: inline-block;
+            background: rgba(34, 197, 94, 0.8);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .debug-info {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            z-index: 1000;
+        }
+        
+        .debug-button {
+            background: rgba(59, 130, 246, 0.8);
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="debug-info">
+        <div>🎬 Тест анимаций</div>
+        <button class="debug-button" onclick="triggerAllAnimations()">Запустить все</button>
+        <button class="debug-button" onclick="location.reload()">Перезагрузить</button>
+    </div>
+
+    <div class="container">
+        <!-- Заголовок -->
+        <h1>🎭 Тест анимаций появления блоков</h1>
+        
+        <!-- Секция 1: Основные анимации -->
+        <section class="test-section">
+            <h2>Основные типы анимаций</h2>
+            
+            <div class="test-card animate-fade-up">
+                <h3>Fade Up Animation</h3>
+                <p>Этот блок появляется снизу вверх с плавным изменением прозрачности.</p>
+            </div>
+            
+            <div class="test-card animate-fade-left">
+                <h3>Fade Left Animation</h3>
+                <p>Этот блок появляется слева направо.</p>
+            </div>
+            
+            <div class="test-card animate-fade-right">
+                <h3>Fade Right Animation</h3>
+                <p>Этот блок появляется справа налево.</p>
+            </div>
+            
+            <div class="test-card animate-scale">
+                <h3>Scale Animation</h3>
+                <p>Этот блок появляется с эффектом масштабирования.</p>
+            </div>
+        </section>
+        
+        <!-- Секция 2: Breakdown Items -->
+        <section class="test-section">
+            <h2>Breakdown Items с задержками</h2>
+            
+            <div class="breakdown-item">
+                <h3>Первый пункт</h3>
+                <div class="highlight-pill">Highlight Pill 1</div>
+                <p>Этот элемент появляется первым в последовательности.</p>
+            </div>
+            
+            <div class="breakdown-item">
+                <h3>Второй пункт</h3>
+                <div class="highlight-pill">Highlight Pill 2</div>
+                <p>Этот элемент появляется вторым с небольшой задержкой.</p>
+            </div>
+            
+            <div class="breakdown-item">
+                <h3>Третий пункт</h3>
+                <div class="highlight-pill">Highlight Pill 3</div>
+                <p>Этот элемент появляется третьим.</p>
+            </div>
+            
+            <div class="breakdown-item bonus-item">
+                <h3>🎁 Бонусный элемент</h3>
+                <div class="highlight-pill">Особый бонус</div>
+                <p>Этот элемент имеет особую анимацию с золотым свечением.</p>
+            </div>
+        </section>
+        
+        <!-- Секция 3: Отзывы -->
+        <section class="test-section">
+            <div class="section-badge">Реальные результаты</div>
+            <h2>Отзывы клиентов</h2>
+            
+            <div class="grid">
+                <div class="video-testimonial-card">
+                    <h3>Видео отзыв 1</h3>
+                    <p>Имитация видео отзыва с анимацией появления.</p>
+                </div>
+                
+                <div class="video-testimonial-card">
+                    <h3>Видео отзыв 2</h3>
+                    <p>Второй видео отзыв с задержкой анимации.</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <h3>Текстовый отзыв</h3>
+                    <p>Обычный текстовый отзыв с плавной анимацией.</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Секция 4: Кнопки -->
+        <section class="test-section">
+            <h2>Анимированные кнопки</h2>
+            
+            <div class="test-card">
+                <p>Кнопки появляются с особой анимацией:</p>
+                <a href="#" class="btn-cta">Первая кнопка</a>
+                <a href="#" class="btn-cta">Вторая кнопка</a>
+                <a href="#" class="btn-cta">Третья кнопка</a>
+            </div>
+        </section>
+        
+        <!-- Секция 5: Анкета -->
+        <section class="test-section">
+            <h2>Особая анимация для анкеты</h2>
+            
+            <div class="anketa-image">
+                📋 Анкета (имитация)
+            </div>
+            
+            <div class="test-card">
+                <p>Анкета появляется с особой 3D анимацией и последующим свечением.</p>
+            </div>
+        </section>
+        
+        <!-- Финальная секция -->
+        <section class="test-section">
+            <div class="test-card animate-fade-up">
+                <h2>🎉 Тест завершен!</h2>
+                <p>Если вы видите все блоки с плавными анимациями, значит все работает корректно.</p>
+                <p>Откройте консоль браузера (F12), чтобы увидеть логи анимаций.</p>
+                <a href="index.html" class="btn-cta">Вернуться к основному сайту</a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Кнопка "Вверх" для тестирования -->
+    <div class="fixed-buttons">
+        <a href="#" class="btn-up">Вверх ↑</a>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

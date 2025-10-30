@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест JavaScript исправления пилюль</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+    <style>
+        .debug-info {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 11px;
+            z-index: 10000;
+            max-width: 200px;
+        }
+        
+        .debug-button {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 10px;
+            cursor: pointer;
+            margin: 2px;
+        }
+        
+        .debug-button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <div class="debug-info">
+        <div>📱 Разрешение: <span id="resolution">Загрузка...</span></div>
+        <div>🔧 JavaScript исправление</div>
+        <div>
+            <button class="debug-button" onclick="window.pillsMobileFix.fix()">Исправить</button>
+            <button class="debug-button" onclick="location.reload()">Перезагрузить</button>
+        </div>
+        <div id="debug-log" style="font-size: 9px; margin-top: 5px; max-height: 100px; overflow-y: auto;"></div>
+    </div>
+
+    <div class="container">
+        <section class="breakdown-section">
+            <div class="breakdown-header">
+                <h2>Тест JavaScript исправления пилюль</h2>
+                <p>Пилюли должны исправляться автоматически через JavaScript</p>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">1</span>Полный разбор твоей ситуации и жизни
+                </div>
+                <div class="breakdown-description">
+                    <p>Эта пилюля должна быть исправлена JavaScript'ом и оставаться в одну строку.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">2</span>Разбор анализов на гормоны
+                </div>
+                <div class="breakdown-description">
+                    <p>По желанию — рекомендации по точечной работе с каждым гормоном.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">3</span>Супер-длинный-текст-который-должен-правильно-переноситься-внутри-одной-пилюли-без-разбивки-на-этажи-благодаря-JavaScript
+                </div>
+                <div class="breakdown-description">
+                    <p>Этот очень длинный текст должен переноситься внутри пилюли, а не создавать новые строки.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item bonus-item">
+                <div class="highlight-pill">
+                    <img src="images/icon-gift.svg" class="pill-icon" alt="Подарок">
+                    Личная поддержка в чате на протяжении месяца
+                </div>
+                <div class="breakdown-description">
+                    <p>Бонусная пилюля с иконкой тоже должна быть исправлена.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <h4>Тест добавления новой пилюли:</h4>
+                <button class="debug-button" onclick="addNewPill()">Добавить пилюлю</button>
+                <div id="new-pills-container"></div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Логирование для отладки
+        const originalConsoleLog = console.log;
+        console.log = function(...args) {
+            originalConsoleLog.apply(console, args);
+            const debugLog = document.getElementById('debug-log');
+            if (debugLog) {
+                const logEntry = document.createElement('div');
+                logEntry.textContent = args.join(' ');
+                debugLog.appendChild(logEntry);
+                debugLog.scrollTop = debugLog.scrollHeight;
+            }
+        };
+        
+        function updateResolution() {
+            document.getElementById('resolution').textContent = `${window.innerWidth}x${window.innerHeight}`;
+        }
+        
+        function addNewPill() {
+            const container = document.getElementById('new-pills-container');
+            const newPill = document.createElement('div');
+            newPill.className = 'breakdown-item';
+            newPill.innerHTML = `
+                <div class="highlight-pill">
+                    <span class="pill-number">${container.children.length + 4}</span>Динамически добавленная пилюля с длинным текстом
+                </div>
+                <div class="breakdown-description">
+                    <p>Эта пилюля была добавлена динамически и должна автоматически исправиться.</p>
+                </div>
+            `;
+            container.appendChild(newPill);
+        }
+        
+        window.addEventListener('load', updateResolution);
+        window.addEventListener('resize', updateResolution);
+        window.addEventListener('orientationchange', () => {
+            setTimeout(updateResolution, 100);
+        });
+    </script>
+    
+    <!-- Подключаем наш JavaScript исправления -->
+    <script src="js/pills-mobile-fix.js"></script>
+</body>
+</html>

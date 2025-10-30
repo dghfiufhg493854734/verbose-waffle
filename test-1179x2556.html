@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест для разрешения 1179x2556</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/testimonials-modern.css">
+    <link rel="stylesheet" href="css/glassmorphism.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+    <style>
+        .debug-info {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            z-index: 10000;
+        }
+        
+        .alignment-guide {
+            position: fixed;
+            left: 50px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: rgba(255, 0, 0, 0.3);
+            z-index: 9999;
+            pointer-events: none;
+        }
+        
+        .center-guide {
+            position: fixed;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: rgba(0, 255, 0, 0.3);
+            z-index: 9999;
+            pointer-events: none;
+            transform: translateX(-50%);
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 300vh;
+        }
+    </style>
+</head>
+<body>
+    <!-- Направляющие линии -->
+    <div class="alignment-guide"></div>
+    <div class="center-guide"></div>
+    
+    <div class="debug-info">
+        <div>📏 Разрешение: <span id="resolution">Загрузка...</span></div>
+        <div>🎯 Режим: Тест 1179x2556</div>
+        <div>📍 Красная линия = левое выравнивание</div>
+        <div>📍 Зеленая линия = центр экрана</div>
+    </div>
+
+    <!-- Hero секция -->
+    <div class="container hero-container">
+        <section class="main-offer">
+            <h1>Стратегическая сессия от Александра</h1>
+            <p class="subtitle">Этот заголовок и текст должны быть выровнены влево, ближе к красной линии</p>
+            
+            <div class="features">
+                <div class="feature-item">
+                    <img src="images/icon-files.svg" alt="Иконка" style="width: 24px; height: 24px;">
+                    <p>Первая особенность - выравнивание влево</p>
+                </div>
+                <div class="feature-item">
+                    <img src="images/icon-plan.svg" alt="Иконка" style="width: 24px; height: 24px;">
+                    <p>Вторая особенность - тоже влево</p>
+                </div>
+            </div>
+            
+            <div class="author-block">
+                <img src="images/author.png" alt="Александр" class="author-photo" style="width: 80px; height: 80px; border-radius: 50%;">
+                <div class="author-info">
+                    <h3>Александр Свят</h3>
+                    <p>Блок автора тоже должен быть выровнен влево</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Обычная секция -->
+    <div class="container">
+        <section class="about-section">
+            <h2>Почему Я так уверенно об этом заявляю?</h2>
+            <div class="about-text">
+                <p>Этот текст должен быть выровнен влево, ближе к красной направляющей линии. Заголовок тоже должен быть слева.</p>
+                <p>Проверяем, что все блоки кроме отзывов смещены влево от центра.</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Breakdown секция -->
+    <div class="container">
+        <section class="breakdown-section">
+            <div class="breakdown-header">
+                <h2>Что ты получишь</h2>
+                <p>Заголовок секции должен быть выровнен влево</p>
+            </div>
+
+            <div class="breakdown-item">
+                <h4>Первое, что Ты получишь:</h4>
+                <div class="highlight-pill"><span class="pill-number">1</span>Полный разбор твоей ситуации</div>
+                <p>Этот блок должен быть выровнен влево. Highlight pill тоже должен быть слева.</p>
+            </div>
+
+            <div class="breakdown-item">
+                <h4>Второе, что Ты получишь:</h4>
+                <div class="highlight-pill"><span class="pill-number">2</span>Разбор анализов на гормоны</div>
+                <p>Второй блок тоже выровнен влево от центра экрана.</p>
+            </div>
+
+            <div class="breakdown-item bonus-item">
+                <h4>🎁 Бонусный элемент</h4>
+                <div class="highlight-pill">Особый бонус</div>
+                <p>Бонусный элемент с золотой рамкой, но тоже выровнен влево.</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- СЕКЦИЯ ОТЗЫВОВ - ДОЛЖНА ОСТАТЬСЯ ПО ЦЕНТРУ -->
+    <section class="testimonials-modern">
+        <div class="container">
+            <div class="testimonials-header">
+                <div class="section-badge">
+                    <img src="images/icon-verified.svg" alt="Проверено" style="width: 16px; height: 16px;">
+                    <span>Реальные результаты</span>
+                </div>
+                <h2>Что происходит с мужчинами после стратегических сессий</h2>
+                <p class="section-subtitle">ЭТА СЕКЦИЯ ДОЛЖНА ОСТАТЬСЯ ПО ЦЕНТРУ (зеленая линия)</p>
+            </div>
+
+            <div class="video-testimonials-grid">
+                <div class="video-testimonial-card">
+                    <div class="video-container" style="height: 200px; background: rgba(0,0,0,0.3); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                        <div class="play-button" style="width: 60px; height: 60px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center;">▶</div>
+                    </div>
+                    <div class="testimonial-info">
+                        <h4>Отзыв 1 - по центру</h4>
+                        <div class="testimonial-meta">Клиент • 2 минуты</div>
+                        <div class="testimonial-preview">Этот отзыв должен быть выровнен по центру экрана.</div>
+                    </div>
+                </div>
+
+                <div class="video-testimonial-card">
+                    <div class="video-container" style="height: 200px; background: rgba(0,0,0,0.3); border-radius: 12px; display: flex; align-items: center; justify-content: center;">
+                        <div class="play-button" style="width: 60px; height: 60px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center;">▶</div>
+                    </div>
+                    <div class="testimonial-info">
+                        <h4>Отзыв 2 - по центру</h4>
+                        <div class="testimonial-meta">Клиент • 3 минуты</div>
+                        <div class="testimonial-preview">Второй отзыв тоже по центру.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Финальная секция -->
+    <div class="container">
+        <section class="final-pitch-section">
+            <h2>Финальный блок</h2>
+            <div class="final-text-block">
+                <p>Этот финальный блок снова должен быть выровнен влево, как и все остальные блоки кроме отзывов.</p>
+                <a href="#" class="btn-cta">Кнопка влево</a>
+                <a href="#" class="btn-secondary">Вторая кнопка</a>
+            </div>
+        </section>
+    </div>
+
+    <!-- P.S. секция -->
+    <div class="container">
+        <section class="ps-section">
+            <div class="ps-block">
+                <h4>P.S. Заключительный блок</h4>
+                <p>P.S. блок тоже должен быть выровнен влево от центра экрана.</p>
+                <a href="#" class="btn-cta">Финальная кнопка →</a>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function updateResolution() {
+            document.getElementById('resolution').textContent = `${window.innerWidth}x${window.innerHeight}`;
+        }
+        
+        window.addEventListener('load', updateResolution);
+        window.addEventListener('resize', updateResolution);
+        
+        // Показать/скрыть направляющие по клику
+        document.addEventListener('click', function(e) {
+            if (e.ctrlKey) {
+                const guides = document.querySelectorAll('.alignment-guide, .center-guide');
+                guides.forEach(guide => {
+                    guide.style.display = guide.style.display === 'none' ? 'block' : 'none';
+                });
+            }
+        });
+        
+        console.log('📱 Тест для разрешения 1179x2556');
+        console.log('🎯 Все блоки кроме отзывов должны быть выровнены влево');
+        console.log('📍 Ctrl+Click для скрытия/показа направляющих');
+    </script>
+</body>
+</html>

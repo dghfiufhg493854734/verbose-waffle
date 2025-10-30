@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест реальных пилюль</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/mobile-responsive.css">
+    <style>
+        .debug-info {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            z-index: 10000;
+        }
+    </style>
+</head>
+<body>
+    <div class="debug-info">
+        <div>📱 Разрешение: <span id="resolution">Загрузка...</span></div>
+        <div>🎯 Реальная структура</div>
+    </div>
+
+    <div class="container">
+        <section class="breakdown-section">
+            <div class="breakdown-header">
+                <h2>Что Ты получишь:</h2>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">1</span>Полный разбор твоей ситуации и жизни
+                </div>
+                <div class="breakdown-description">
+                    <p>Покажу, что тебя тормозит и что мешает. Откуда растут ноги и что с этим делать.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">2</span>Разбор анализов на гормоны
+                </div>
+                <div class="breakdown-description">
+                    <p>По желанию — рекомендации по точечной работе с каждым гормоном.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item">
+                <div class="highlight-pill">
+                    <span class="pill-number">3</span>Алгоритм работы с ребенком
+                </div>
+                <div class="breakdown-description">
+                    <p>Представь: ты знаешь утром в какой настроение ребенок и можешь управлять им.</p>
+                </div>
+            </div>
+            
+            <div class="breakdown-item bonus-item">
+                <div class="highlight-pill">
+                    <img src="images/icon-gift.svg" class="pill-icon" alt="Подарок">
+                    Личная поддержка в чате на протяжении месяца
+                </div>
+                <div class="breakdown-description">
+                    <p>Это не обычная поддержка. Я буду лично отвечать на твои вопросы и помогать с реализацией.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function updateResolution() {
+            document.getElementById('resolution').textContent = `${window.innerWidth}x${window.innerHeight}`;
+        }
+        
+        window.addEventListener('load', updateResolution);
+        window.addEventListener('resize', updateResolution);
+        window.addEventListener('orientationchange', () => {
+            setTimeout(updateResolution, 100);
+        });
+    </script>
+</body>
+</html>
